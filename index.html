@@ -1122,6 +1122,12 @@ html,body{margin:0}
  #archivo-view .arch-intro .leer{font-size:12px!important;padding:2px 0}
  #archivo-view .arch-intro:not(.abierto) .intro-cta{display:none}
 }
+/* 19/12 · alineación general: logo más a la izquierda, todo al mismo margen */
+header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-right:clamp(20px,2.6vw,44px)}
+#acompanar .split-main,.cl-hero .split-main,.tut-texto{padding-left:0!important}
+.cl-hero .cl-datos{margin-left:0!important}
+.cl-hero{padding-bottom:clamp(40px,5vw,72px)!important}
+.tv .wrap{max-width:1240px}
 </style>
 </head>
 <body>
@@ -2432,11 +2438,9 @@ if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>{if(e
 function route(){
   const h=location.hash.slice(1);const arch=h==='archivo',tf=h==='taller-foto',te=h==='taller-escritura',cli=h==='clinica'||tf||te;const rel=h==='reloj';$('#reloj-view').hidden=!rel;if(rel){$('#home-view').hidden=true;$('#archivo-view').hidden=true;$('#clinica-view').hidden=true;$('#taller-view').hidden=true;$('#escritura-view').hidden=true;homeHidden=true;archOn=false;closeSheet();document.body.classList.remove('en-archivo');document.querySelectorAll('nav.main a').forEach(a=>{a.removeAttribute('aria-current');if(a.dataset.route==='reloj')a.setAttribute('aria-current','page')});scrollTo(0,0);relojOn();return}relojOff();
   $('#home-view').hidden=arch||cli;{const PG=['tutorias','talleres'];const pg=!arch&&!cli&&PG.includes(h);const hv=$('#home-view');const antes=hv.dataset.p;hv.dataset.p=pg?h:'inicio';if(pg){homeHidden=true;archOn=false;closeSheet();document.body.classList.remove('en-archivo');document.querySelectorAll('nav.main a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+h));document.querySelectorAll('nav.main a[aria-current]').forEach(a=>a.setAttribute('aria-current','page'));scrollTo(0,0);requestAnimationFrame(()=>dispatchEvent(new Event('resize')));return}if(antes&&antes!=='inicio')requestAnimationFrame(()=>dispatchEvent(new Event('resize')))}$('#archivo-view').hidden=!arch;$('#clinica-view').hidden=!(cli&&!tf&&!te);$('#taller-view').hidden=!tf;$('#escritura-view').hidden=!te;homeHidden=arch||cli;
-  document.querySelectorAll('nav.main a').forEach(a=>{if(a.getAttribute('href')==='#acompanar'||a.getAttribute('href')==='#clinica')a.toggleAttribute('aria-current',cli&&!tf&&!te);if(a.getAttribute('href')==='#talleres')a.toggleAttribute('aria-current',tf||te)});
+  document.querySelectorAll('nav.main a').forEach(a=>{const on=a.getAttribute('href')==='#'+h;if(on)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
   if(cli){archOn=false;closeSheet();scrollTo(0,0);drawFmt();requestAnimationFrame(drawTfDeco);return}
   document.body.classList.toggle('en-archivo',arch);
-  document.querySelectorAll('nav.main a').forEach(a=>a.toggleAttribute('aria-current',arch&&a.dataset.route==='archivo'));
-  document.querySelectorAll('nav.main a[aria-current]').forEach(a=>a.setAttribute('aria-current','page'));
   if(arch){if(!archOn){archOn=true;buildFolders();requestAnimationFrame(frame)}scrollTo(0,0)}
   else{archOn=false;closeSheet();const el=h&&document.getElementById(h);if(el&&h!=='inicio'){el.scrollIntoView({behavior:reduce?'auto':'smooth'});for(const t of [900,1800])setTimeout(()=>{if(location.hash.slice(1)===h&&Math.abs(el.getBoundingClientRect().top)>90)el.scrollIntoView({behavior:'auto'})},t)}else if(h==='inicio')scrollTo({top:0,behavior:reduce?'auto':'smooth'});drawHero();drawFmt()}
 }
