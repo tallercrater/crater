@@ -1187,6 +1187,7 @@ header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-righ
 #home-view[data-p="acerca"] #misionLarga{display:block!important}
 #home-view[data-p="acerca"] #misionBtn{display:none}
 .mision-frase{font-size:clamp(22px,2.1vw,30px)!important;line-height:1.35!important;margin:0 0 28px!important;max-width:30ch}
+@media (min-width:821px){.mision-frase{max-width:none;font-size:clamp(20px,1.75vw,25px)!important}}
 .mision-home .btn{border-color:#fff;color:#fff}
 .mision-home .btn:hover{background:#fff;color:var(--azul,#2E45A9)}
 .acerca-coord-n a{color:inherit;text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s}.acerca-coord-n a:hover,.acerca-coord-n a:focus-visible{border-bottom-color:currentColor}
@@ -1202,6 +1203,9 @@ header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-righ
 .acerca-grid p{max-width:62ch}
 .cl-verano{margin:clamp(20px,2.4vw,28px) 0 0;font-size:13px!important;color:var(--ink-soft)}.cl-reloj-nota{margin:12px 0 0;color:var(--ink-soft)}.cl-reloj-nota a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .cl-conv h2.cl-conv-t{font-size:var(--t1)!important;line-height:1.05!important}
+.cl-hor-cta{margin-top:24px}
+section.blk:has(#proc){padding-bottom:clamp(56px,6vw,88px)!important}
+.pie-wa{display:inline-flex;align-items:center;gap:8px;margin-top:14px;color:inherit;text-decoration:underline;text-underline-offset:3px}
 </style>
 </head>
 <body>
@@ -1445,7 +1449,7 @@ header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-righ
           <article><p class="tv-kicker">Sesión suelta</p><p class="disp tv-precio">35 €<span>40 USD</span></p><p>Un encuentro de una hora para abordar una cuestión puntual.</p><p class="tv-incl">Incluye un documento personalizado con lo conversado.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdaRu0aDtVqeXDwZ67Z5JhxPZCqjHfbXLHC2gWuuIJTN6gYow/viewform" target="_blank" rel="noopener">Quiero una sesión</a></article>
           <article class="dest"><span class="tv-tag">Recomendada</span><p class="tv-kicker">Cuatro encuentros</p><p class="disp tv-precio">130 €<span>140 USD</span></p><p>Encuentros periódicos para sostener un proceso. Ahorrás 10 € · 20 USD.</p><p class="tv-incl">Incluye un documento personalizado después de cada encuentro.</p><a class="btn solid tv-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdaRu0aDtVqeXDwZ67Z5JhxPZCqjHfbXLHC2gWuuIJTN6gYow/viewform" target="_blank" rel="noopener">Quiero los cuatro</a></article>
         </div>
-        <p class="tv-nota">Online por Google Meet, de lunes a sábados en horarios flexibles. Pago por adelantado por transferencia bancaria en Europa, Argentina o Uruguay, o por Bizum (España). Desde Latinoamérica podés pagar en tu moneda local al cambio del día.</p>
+        <p class="tv-nota">Online por Google Meet, de lunes a viernes en horarios flexibles. Pago por adelantado por transferencia bancaria en Europa, Argentina o Uruguay, o por Bizum (España). Desde Latinoamérica podés pagar en tu moneda local al cambio del día.</p>
         <div class="tv-charla wa-bloque" hidden><p class="disp tv-charla-t" aria-label="¿Tenés dudas?"><span class="inv" aria-hidden="true">?</span><span aria-hidden="true">Tenés dudas?</span></p><p>Escribinos y te respondemos.</p><div class="tv-charla-acc"><a class="btn link wa-link" data-wa="Hola, tengo una duda sobre las tutorías de Cráter." href="#" target="_blank" rel="noopener" hidden>Escribinos por WhatsApp</a></div></div>
       </div>
 
@@ -1540,6 +1544,7 @@ header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-righ
         <div>
           <h2 class="disp">Escribinos</h2>
           <div class="mail"><span id="mailTxt">tallercrater@gmail.com</span><button type="button" id="copyMail">Copiar</button></div>
+          <a class="pie-wa" href="https://wa.me/34644957843?text=Hola%2C%20quiero%20hacer%20una%20consulta%20sobre%20Cr%C3%A1ter." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" d="M4.2 19.8l1.1-3.9A8.2 8.2 0 1 1 8.4 19l-4.2.8z"/></svg>Escribinos por WhatsApp</a>
           <p style="margin:18px 0 0;display:flex;gap:24px;flex-wrap:wrap"><a href="https://www.instagram.com/____crater/" target="_blank" rel="noopener">Instagram @____crater ↗</a><a href="#archivo">Archivo vivo</a><a href="#reloj">Reloj</a></p>
         </div>
         <div class="news">
@@ -1610,6 +1615,7 @@ header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-righ
             <div><dt>México y Centroamérica</dt><dd>9 a 11 h</dd></div>
             <div><dt>España, Francia e Italia</dt><dd>17 a 19 h</dd></div>
           </dl>
+          <a class="btn solid cl-hor-cta" href="https://forms.gle/jM4rBpWTqxHNSegD8" target="_blank" rel="noopener">Quiero postularme al Grupo 1</a>
         </div>
         <div class="cl-hor">
           <p class="cl-hor-k">Grupo 2</p>
@@ -1621,6 +1627,7 @@ header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-righ
             <div><dt>Colombia, Perú y Ecuador</dt><dd>12 a 14 h</dd></div>
             <div><dt>México y Centroamérica</dt><dd>11 a 13 h</dd></div>
           </dl>
+          <a class="btn solid cl-hor-cta" href="https://forms.gle/jM4rBpWTqxHNSegD8" target="_blank" rel="noopener">Quiero postularme al Grupo 2</a>
         </div>
       </div>
       <p class="cl-verano">Horarios según el horario de verano de España. Con el cambio de hora, en algunos meses pueden correrse una hora.</p>
@@ -2596,7 +2603,7 @@ function route(){
   if(arch){if(!archOn){archOn=true;buildFolders();requestAnimationFrame(frame)}scrollTo(0,0)}
   else{archOn=false;closeSheet();const el=h&&document.getElementById(h);if(el&&h!=='inicio'){el.scrollIntoView({behavior:reduce?'auto':'smooth'});for(const t of [900,1800])setTimeout(()=>{if(location.hash.slice(1)===h&&Math.abs(el.getBoundingClientRect().top)>90)el.scrollIntoView({behavior:'auto'})},t)}else if(h==='inicio')scrollTo({top:0,behavior:reduce?'auto':'smooth'});drawHero();drawFmt()}
 }
-addEventListener('hashchange',route);{const se=()=>{const v=$('#inicio');document.body.classList.toggle('sobre-espiral',!homeHidden&&!!v&&v.offsetParent!==null&&v.getBoundingClientRect().bottom>80)};addEventListener('scroll',se,{passive:true});addEventListener('hashchange',()=>setTimeout(se,50));se()}{const fb=e=>{const r=document.createRange();const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.textContent.trim()?1:3});const t=w.nextNode();if(!t)return null;r.setStart(t,0);r.setEnd(t,1);const q=r.getClientRects()[0];return q?q.bottom:null};
+addEventListener('hashchange',route);{const se=()=>{const v=$('#inicio');document.body.classList.toggle('sobre-espiral',!homeHidden&&!!v&&v.offsetParent!==null&&v.getBoundingClientRect().bottom>80)};addEventListener('scroll',se,{passive:true});addEventListener('hashchange',()=>setTimeout(se,50));se()}{const fb=e=>{const w=document.createTreeWalker(e,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.textContent.trim()?1:3});const t=w.nextNode();if(!t)return null;const m=document.createElement('span');m.className='bl';t.parentNode.insertBefore(m,t);const y=m.getBoundingClientRect().bottom;m.remove();return y};
 const al=()=>{const h=document.querySelector('#acerca h2'),a=$('#blTit');if(!h||!a)return;h.style.transform='';
  const pares=[[h,['#misionCorta','.mision-home']],[document.querySelector('#acerca-nombre h2'),['#acerca-nombre .acerca-grid>div']],[document.querySelector('#acerca-coord h2'),['#acerca-coord .acerca-grid>div']]];
  pares.forEach(([t,sels])=>{sels.forEach(s=>{const d=document.querySelector(s);if(d)d.style.marginTop=''})});
@@ -2616,7 +2623,7 @@ let d='M'+pts[0];const vert=pts[1][0]-pts[0][0]<5;
 for(let i=1;i<pts.length;i++){const[a,b]=pts[i-1],[c,e]=pts[i];if(vert){const off=(i%2?-1:1)*0;d+=` C${a+40},${b+(e-b)*.4} ${c+40},${b+(e-b)*.6} ${c},${e}`}else{const mx=(a+c)/2;d+=` C${mx},${b} ${mx},${e} ${c},${e}`}}
 const v=box.querySelector('.proc-vuelta').getBoundingClientRect();const lis=[...box.querySelectorAll('li')].map(l=>l.getBoundingClientRect());const bot=Math.max(...lis.map(r=>r.bottom))-R.top;const l0=lis[0].bottom-R.top+8,l4=lis[lis.length-1].bottom-R.top+8;const vy=v.top-R.top+v.height/2;const L=pts[pts.length-1],F=pts[0];
 let d2;if(vert){d2=`M${L[0]},${L[1]} C${L[0]-60},${vy} ${F[0]-70},${(F[1]+vy)/2} ${F[0]},${F[1]}`;}else{const lx=v.left-R.left+v.width+16,fx=v.left-R.left-16;d2=`M${L[0]},${l4} C${L[0]},${vy} ${L[0]},${vy} ${lx},${vy} M${fx},${vy} C${F[0]},${vy} ${F[0]},${vy} ${F[0]},${l0}`}
-svg.innerHTML='';for(const [dd,op] of [[d,.9],[d2,.5]]){const p=document.createElementNS(NS,'path');p.setAttribute('d',dd);p.setAttribute('fill','none');p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','1.6');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-dasharray','0.1 7');p.setAttribute('opacity',op);svg.appendChild(p)}}
+svg.innerHTML='';for(const [dd,op] of [[d,.9]]){const p=document.createElementNS(NS,'path');p.setAttribute('d',dd);p.setAttribute('fill','none');p.setAttribute('stroke','currentColor');p.setAttribute('stroke-width','1.6');p.setAttribute('stroke-linecap','round');p.setAttribute('stroke-dasharray','0.1 7');p.setAttribute('opacity',op);svg.appendChild(p)}}
 draw();addEventListener('resize',draw);if(document.fonts)document.fonts.ready.then(draw);new ResizeObserver(draw).observe(box);})();
 
 /* hormiga: nubecita al tocar (al pasar el cursor la muestra el CSS) */
