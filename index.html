@@ -1440,13 +1440,13 @@ header.top .wrap{max-width:none;padding-left:clamp(20px,2.6vw,44px);padding-righ
 
       <div class="tv-precios">
         <h3 class="disp tv-h2">Elegí cómo empezar</h3>
-        <p class="tv-cupos">Cada mes se abren uno o dos lugares nuevos.</p>
+        <p class="tv-cupos">Acompañamos pocos procesos a la vez, para estar cerca de cada uno.</p>
         <div class="tv-cards">
           <article><p class="tv-kicker">Sesión suelta</p><p class="disp tv-precio">35 €<span>40 USD</span></p><p>Un encuentro de una hora para abordar una cuestión puntual.</p><p class="tv-incl">Incluye un documento personalizado con lo conversado.</p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdaRu0aDtVqeXDwZ67Z5JhxPZCqjHfbXLHC2gWuuIJTN6gYow/viewform" target="_blank" rel="noopener">Quiero una sesión</a></article>
           <article class="dest"><span class="tv-tag">Recomendada</span><p class="tv-kicker">Cuatro encuentros</p><p class="disp tv-precio">130 €<span>140 USD</span></p><p>Encuentros periódicos para sostener un proceso. Ahorrás 10 € · 20 USD.</p><p class="tv-incl">Incluye un documento personalizado después de cada encuentro.</p><a class="btn solid tv-cta" href="https://docs.google.com/forms/d/e/1FAIpQLSdaRu0aDtVqeXDwZ67Z5JhxPZCqjHfbXLHC2gWuuIJTN6gYow/viewform" target="_blank" rel="noopener">Quiero los cuatro</a></article>
         </div>
         <p class="tv-nota">Online por Google Meet, de lunes a sábados en horarios flexibles. Pago por adelantado por transferencia bancaria en Europa, Argentina o Uruguay, o por Bizum (España). Desde Latinoamérica podés pagar en tu moneda local al cambio del día.</p>
-        <div class="tv-charla wa-bloque" hidden><p class="disp tv-charla-t" aria-label="¿Todavía lo estás pensando?"><span class="inv" aria-hidden="true">?</span><span aria-hidden="true">Todavía lo estás pensando?</span></p><p>Charlemos 15 minutos, sin costo y sin compromiso, para ver si las tutorías son para vos.</p><div class="tv-charla-acc"><a class="btn link wa-link" data-wa="Hola, quiero agendar la charla de 15 minutos sin costo." href="#" target="_blank" rel="noopener" hidden>Agendar la charla</a><a class="btn link wa-link" data-wa="Hola, tengo una duda sobre las tutorías de Cráter." href="#" target="_blank" rel="noopener" hidden>Escribinos por WhatsApp</a></div></div>
+        <div class="tv-charla wa-bloque" hidden><p class="disp tv-charla-t" aria-label="¿Tenés dudas?"><span class="inv" aria-hidden="true">?</span><span aria-hidden="true">Tenés dudas?</span></p><p>Escribinos y te respondemos.</p><div class="tv-charla-acc"><a class="btn link wa-link" data-wa="Hola, tengo una duda sobre las tutorías de Cráter." href="#" target="_blank" rel="noopener" hidden>Escribinos por WhatsApp</a></div></div>
       </div>
 
       <div class="tv-faq tut-faq" id="tutFaq">
@@ -2199,7 +2199,7 @@ function initVortex(){
   addEventListener('scroll',mover,{passive:true});
   new ResizeObserver(()=>dibujar()).observe(sec);dibujar();
 })();
-(function(){var WA_NUM='';if(!WA_NUM)return;document.querySelectorAll('.wa-link').forEach(function(a){a.href='https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(a.dataset.wa||'');a.hidden=false});document.querySelectorAll('.wa-bloque').forEach(function(d){d.hidden=false})})();
+(function(){var WA_NUM='34644957843';if(!WA_NUM)return;document.querySelectorAll('.wa-link').forEach(function(a){a.href='https://wa.me/'+WA_NUM+'?text='+encodeURIComponent(a.dataset.wa||'');a.hidden=false});document.querySelectorAll('.wa-bloque').forEach(function(d){d.hidden=false})})();
 $('#bioBtn').onclick=()=>{const abierta=$('#bioLarga').hidden;$('#bioLarga').hidden=!abierta;$('#bioBtn').textContent=abierta?'Ver menos':'Saber más';$('#bioBtn').setAttribute('aria-expanded',abierta)};
 $('#misionBtn').onclick=()=>{const abierta=$('#misionLarga').hidden;$('#misionLarga').hidden=!abierta;$('#misionBtn').textContent=abierta?'Ver menos':'Quiero saber más';$('#misionBtn').setAttribute('aria-expanded',abierta);if(!abierta)$('#acerca').scrollIntoView({behavior:reduce?'auto':'smooth'})};
 
